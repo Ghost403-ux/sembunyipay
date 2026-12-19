@@ -1,0 +1,1 @@
+{"name":"sembunyipay","version":"1.0.0","type":"module","description":"Private split bills and group payments on AnomaPay (BNB Chain) — dry-run planner","scripts":{"test":"node --test test/lib.test.mjs"},"license":"MIT","dependencies":{"@anomaorg/anoma-app-sdk":"^2.0.1"}}

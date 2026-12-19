@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:11,200
+Split a dinner in stablecoins on a public chain, and the explorer shows who paid whom, how much, and when. Forever. SembunyiPay splits the bill, not your privacy.
+
+2
+00:00:11,200 --> 00:00:23,933
+AnomaPay shielded transfers hide amounts and parties. SembunyiPay uses the Anoma App SDK multi receiver transfer: one atomic shielded payment settles the whole group on BNB Chain.
+
+3
+00:00:23,933 --> 00:00:36,400
+Shares are computed in exact micro units with largest remainder rounding, so they always sum to the bill. Weights handle the friend who ordered double. Names and memos never go on chain.
+
+4
+00:00:36,400 --> 00:00:48,467
+One payer can settle everyone at once. Or flip it: each person gets a private payment request link and pays the collector shielded. Rent, arisan, team lunch, same flow.
+
+5
+00:00:48,467 --> 00:01:04,600
+This demo is a dry run. No wallet, no signing, no funds move, no fake hashes. But the integration is real: fourteen of fourteen tests pass, including a live keyring and Pay Address test against the Anoma App SDK.
+
+6
+00:01:04,600 --> 00:01:17,133
+Private group payments made easy, built on AnomaPay for BNB Chain. Roadmap: QR request links, recurring rent splits, and private receipt commitments. Thank you for watching.
